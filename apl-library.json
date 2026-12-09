@@ -1,20 +1,20 @@
 {
-  "name": "mongomock_ng",
-  "package": "mongomock-ng",
-  "version": "1.0.0",
-  "title": "مكتبة mongomock_ng — مكتبة mongomock_ng للغة APL للغة APL",
-  "description": "مكتبة mongomock_ng للغة APL. كلمات عربية للغة APL تلف حزمة mongomock_ng.",
-  "entry": "mongomock_ng_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mongomock-ng"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mongomock_ng"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mongomock_ng"
+ "name": "mongomock_ng",
+ "package": "mongomock-ng",
+ "version": "1.0.0",
+ "title": "مكتبة mongomock_ng للغة APL",
+ "description": "مكتبة mongomock_ng للغة APL. كلمات عربية للغة APL تلف حزمة mongomock_ng.",
+ "entry": "mongomock_ng_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mongomock-ng"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mongomock_ng"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mongomock_ng"
 }
