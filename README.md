@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة mongomock_ng للغة APL
 
 مكتبة mongomock_ng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mongomock_ng`.
